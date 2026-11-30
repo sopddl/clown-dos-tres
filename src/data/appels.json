@@ -23,7 +23,7 @@
    "https://www.placegrenet.fr/2024/05/13/le-festival-du-numero-de-clown-de-retour-au-parc-bachelard-de-grenoble-pour-une-dixieme-edition/629194"
   ],
   "fiabilite": "haute",
-  "notes": "Toujours fermé au 2026-11-23 : le site confirme que les candidatures pour l'édition 2027 ouvriront en décembre 2026 (pas encore ouvertes à cette date). C'est le festival le plus proche de la demande (numéros de clown). La date limite n'est pas encore publiée."
+  "notes": "Toujours fermé au 2026-11-30 : le site confirme que les candidatures pour l'édition 2027 ouvriront en décembre 2026 (pas encore ouvertes à cette date). C'est le festival le plus proche de la demande (numéros de clown). La date limite n'est pas encore publiée."
  },
  {
   "nom": "Viva Cité – sélection OFF",
@@ -104,7 +104,7 @@
    "https://www.jds.fr/chalon-sur-saone/manifestations/festival/festival-chalon-dans-la-rue-1489341_A"
   ],
   "fiabilite": "haute",
-  "notes": "Toujours fermé au 2026-11-23 : la page officielle confirme que l'appel « sera ouvert à partir du 1er décembre » (fenêtre similaire à 2026 : 1er décembre 2025 – 8 janvier 2026). Aucun appel 2027 encore publié ; prévoir une fenêtre autour du 1er décembre 2026 – début janvier 2027."
+  "notes": "Toujours fermé au 2026-11-30 : la page officielle confirme que l'appel « sera ouvert à partir du 1er décembre » (fenêtre similaire à 2026 : 1er décembre 2025 – 8 janvier 2026). Aucun appel 2027 encore publié ; prévoir une fenêtre autour du 1er décembre 2026 – début janvier 2027."
  },
  {
   "nom": "Festival international de théâtre de rue d'Aurillac – Compagnies de passage",
@@ -156,7 +156,7 @@
    "https://www.zaccros.org/actualites/festival/candidatez-au-coups-de-pouce/"
   ],
   "fiabilite": "haute",
-  "notes": "Appel 2027 ouvert du 15 novembre 2026 au 15 janvier 2027. Attention : la formulation « être une compagnie implantée en Bourgogne-Franche-Comté ou Centre-Val de Loire » semble désormais une condition d'éligibilité (et non plus une simple priorité comme en 2026) — à confirmer auprès de l'organisation avant de candidater depuis Paris."
+  "notes": "Appel 2027 ouvert du 15 novembre 2026 au 15 janvier 2027. Confirmé le 2026-11-30 sur la page officielle : « être une compagnie implantée en Bourgogne-Franche-Comté ou en Centre-Val de Loire » est désormais une condition d'éligibilité stricte (et non plus une simple priorité) — non accessible à une compagnie parisienne, conservé à titre informatif."
  },
  {
   "nom": "Fest'arts – OFF « Les Primeurs »",
@@ -444,7 +444,7 @@
    "https://espace-avelvor.bzh/evenement/tremplin-de-lhumour-2/"
   ],
   "fiabilite": "haute",
-  "notes": "Toujours fermé au 2026-11-23 : le site confirme une ouverture des inscriptions fin novembre 2026 (imminente, pas encore ouverte à cette date)."
+  "notes": "Toujours fermé au 2026-11-30 : le site annonce une ouverture des inscriptions « fin novembre 2026 », mais cette ouverture n'est pas encore visible sur la page consultée à cette date."
  },
  {
   "nom": "Tremplin des Plages du Rire",
@@ -607,11 +607,11 @@
   "region": "Nouvelle-Aquitaine",
   "pays": "France",
   "lieu": "Auditions au chapiteau de l'École du cirque de Bordeaux",
-  "date_limite": null,
-  "dates_evenement": "7e édition (2025) : inscriptions du 6 au 31/01/2025, auditions le 9/03/2025, restitution du 12 au 14/09/2025 (festival Testes à Têtes, La Teste-de-Buch)",
-  "recurrence": "annuelle (inscriptions janvier-février)",
-  "edition": "7e (2025)",
-  "statut": "récurrent/à venir",
+  "date_limite": "2026-12-06",
+  "dates_evenement": "Inscriptions du 2 novembre au 6 décembre 2026 ; auditions le 24 janvier 2027, sous chapiteau de l'École du cirque de Bordeaux",
+  "recurrence": "annuelle (inscriptions novembre-décembre)",
+  "edition": "campagne 2026-2027",
+  "statut": "ouvert",
   "duree_numero": null,
   "criteres": "15-26 ans, résidant en Gironde, cirque amateur ou en voie de professionnalisation ; solo, duo ou groupe",
   "remuneration": "Accompagnement : ateliers, masterclass, rencontres pros, passages sur scènes professionnelles",
@@ -619,10 +619,11 @@
   "contact": "Inscription en ligne sur gironde.fr",
   "lien": "https://www.gironde.fr/appel-a-projet/tremplin-talents-davance-arts-du-cirque",
   "sources": [
+   "https://www.gironde.fr/appel-a-projet/tremplin-talents-davance-arts-du-cirque",
    "https://bulletinbordelais.eu/tremplin-cirque-le-departement-met-a-lhonneur-de-jeunes-nouvelles-dates-appel-a-candidature-pour-la-7e-edition-de-talents-davance/"
   ],
-  "fiabilite": "moyenne",
-  "notes": "Page gironde.fr en 403. Édition 2026 vue seulement en aperçu de recherche, non vérifiée : limite 25/02/2026, auditions 14/03/2026, restitution 7/06/2026. Tremplin cirque, réservé aux jeunes Girondins."
+  "fiabilite": "haute",
+  "notes": "Page gironde.fr de nouveau accessible au 2026-11-30 (elle renvoyait une erreur 403 précédemment) : campagne 2026-2027 confirmée (inscriptions du 2 novembre au 6 décembre 2026, auditions le 24 janvier 2027). Tremplin cirque réservé aux 15-26 ans résidant en Gironde : non accessible à une compagnie parisienne, conservé à titre informatif."
  },
  {
   "nom": "Scène ouverte – Festival du Clown « comme un petit coquelicot… »",
@@ -879,7 +880,7 @@
    "https://www.fedec.eu/en/article/1009-winter-circus-2027-28-open-call-for-circus-artists-dance-theatre-hurjaruuth-helsinki-fin"
   ],
   "fiabilite": "haute",
-  "notes": "Ce n'est pas un festival : c'est un engagement de plusieurs mois dans un spectacle. Tous les candidats recevront une réponse avant le 31/01/2027. Au 16/11/2026, aucune clôture ni prolongation annoncée malgré la date limite affichée ; candidatures examinées au fil de l'eau."
+  "notes": "Ce n'est pas un festival : c'est un engagement de plusieurs mois dans un spectacle. Tous les candidats recevront une réponse avant le 31/01/2027. Au 2026-11-30, aucune clôture n'est confirmée : les sources précédentes (fedec.eu, circuscentrum.be) renvoient désormais une erreur 404 et le formulaire de candidature ne charge pas correctement. Candidature probablement toujours examinée au fil de l'eau, mais non reconfirmée directement ; contacter wintercircus@hurjaruuth.fi avant de candidater."
  },
  {
   "nom": "LoL! Clown Open Stage",
@@ -1241,5 +1242,56 @@
   ],
   "fiabilite": "moyenne",
   "notes": "Éditions 2023 (clôture vers le 1er février), 2024 et 2025 (clôture le 12 février 2025) confirmées. Aucune édition 2026 ou 2027 trouvée au 2026-11-23 : fenêtre probable janvier-février 2027, à surveiller sur ajuntament.barcelona.cat (rubrique ccivics) ou auprès de cccasagroga@qsl.cat. Le PDF des bases n'a pas pu être entièrement lu : l'éligibilité des compagnies hors Espagne n'est pas confirmée, à vérifier avant de candidater."
+ },
+ {
+  "nom": "Tout l'monde dehors",
+  "type": "festival rue/arts de l'espace public (généraliste)",
+  "organisateur": "Ville de Lyon",
+  "ville": "Lyon",
+  "region": "Auvergne-Rhône-Alpes",
+  "pays": "France",
+  "lieu": "Espace public, les 9 arrondissements de Lyon",
+  "date_limite": "2026-12-08",
+  "dates_evenement": "29 juin – 29 août 2027",
+  "recurrence": "annuel",
+  "edition": null,
+  "statut": "ouvert",
+  "duree_numero": null,
+  "criteres": "Associations et équipes artistiques proposant une programmation gratuite, en plein air, accessible à tous, dans l'espace public lyonnais. Disciplines citées sur la page officielle : musique, cinéma, cirque, théâtre, danse, transdisciplinarité — aucune discipline n'est explicitement exclue. Le clown n'est pas nommé mais rien ne l'exclut (cirque/transdisciplinarité).",
+  "remuneration": null,
+  "frais_inscription": null,
+  "contact": "tlmd.messagerie@mairie-lyon.fr (porteurs de projet sans demande de subvention) ; standard Mairie de Lyon +33 4 72 10 30 30",
+  "lien": "https://www.lyon.fr/node/34853",
+  "sources": [
+   "https://www.lyon.fr/node/34853"
+  ],
+  "fiabilite": "moyenne",
+  "notes": "Festival généraliste d'arts de l'espace public (pas spécifique clown). Dossier via le Portail des aides de la Ville de Lyon pour une demande de subvention, sinon envoi direct par mail. Vérifier auprès de l'organisateur que les numéros de clown/cirque sont bien éligibles avant de candidater."
+ },
+ {
+  "nom": "Est-ce que tu Breizh — scène ouverte « Clowns »",
+  "type": "festival clown / scène ouverte",
+  "organisateur": "Association Est-ce que tu breizh",
+  "ville": "Bulat-Pestivien",
+  "region": "Bretagne",
+  "pays": "France",
+  "lieu": "Bourg de Bulat-Pestivien, 22160 (Côtes-d'Armor)",
+  "date_limite": null,
+  "dates_evenement": "3e édition le 26 septembre 2026 (terminée) ; dates 2027 non annoncées à ce jour",
+  "recurrence": "annuel (depuis 2024)",
+  "edition": "3e en 2026 ; 4e attendue en 2027",
+  "statut": "récurrent/à venir",
+  "duree_numero": "numéro de 5 à 15 minutes (créneau « Scène ouverte clowns » d'1h au programme 2026)",
+  "criteres": "Petit festival associatif mêlant clown, burlesque et musique, avec une scène ouverte explicitement réservée aux clowns. Modalités d'inscription à la scène ouverte non publiées en ligne (ni formulaire, ni date limite) — l'association indique un contact direct.",
+  "remuneration": null,
+  "frais_inscription": null,
+  "contact": "est.ce.que.tu.breizh@gmail.com ; tél. 07 66 37 76 07",
+  "lien": "https://www.est-ce-que-tu-breizh.fr",
+  "sources": [
+   "https://www.festivalenfrance.com/festival/est-ce-que-tu-breizh",
+   "https://www.est-ce-que-tu-breizh.fr"
+  ],
+  "fiabilite": "moyenne",
+  "notes": "Seul festival trouvé avec une scène ouverte NOMMÉE « clowns ». Aucune procédure de candidature formalisée en ligne : contacter l'association pour connaître les modalités (et confirmer que l'édition 2027 aura bien lieu — non confirmé au 2026-11-30)."
  }
 ]
