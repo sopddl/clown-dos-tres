@@ -97,6 +97,25 @@ export const evenements: Evenement[] = [
 		reservation: true,
 	},
 	{
+		// Reprise du concert du 2 décembre ; l’affiche porte la date du 2/12, d’où la photo en visuel.
+		date: 'Mercredi 13 janvier 2027',
+		jour: '2027-01-13',
+		debut: '20:30',
+		heure: '20h30 · durée 65 min',
+		titre: 'Toute la mer du monde',
+		description: [
+			'Ce qu’en dit la presse : « On arrive avec nos certitudes. On arrive en pensant savoir ce qu’est le son d’une guitare et l’on se trompe. On arrive en pensant savoir ce qu’est le rock et on se trompe encore. On ne sait pas, quand il arrive, que l’on va pouvoir en rire ou en pleurer, ou les deux en même temps. On ne sait pas quand ça commence ou si c’est déjà fini. Un concert sommaire où toutes nos certitudes sont balayées dès la première chanson. »',
+			'Guitare et chant : Alexis Delmastro · Musique : France Cartigny · Régie : Sabine Decarpentrie · Coach vocal : Muriel Benazeraf · Auteur : Alex(is).',
+			'Avec le soutien du Dakiling (13), de la Ville de Gaillac (81) et de La Palène (16). Plus d’infos : alexis-delmastro.com',
+		].join('\n\n'),
+		lieu: 'Péniche Grande Fantaisie, 3 quai de l’Oise, 75019 Paris',
+		compagnie: 'Alexis Delmastro',
+		type: 'concert',
+		image: merPhoto,
+		imageAlt: 'Alexis Delmastro, guitare sur l’épaule, au bord d’un champ : visuel du concert Toute la mer du monde, mercredi 13 janvier 2027 à 20h30, Péniche Grande Fantaisie',
+		reservation: true,
+	},
+	{
 		date: 'Samedis et dimanches 14-15 et 21-22 novembre 2026',
 		jour: '2026-11-14',
 		jourFin: '2026-11-22',

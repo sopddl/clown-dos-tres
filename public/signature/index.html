@@ -1,0 +1,142 @@
+<!doctype html>
+<!--
+	Signature mail du collectif, à copier dans Gmail (demande de Pancho, 5 décembre 2026).
+	Page cachée : hors menu, hors sitemap (fichier statique), non indexée.
+	Ne jamais y mettre le Gmail ni le téléphone de Pancho.
+-->
+<html lang="fr">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<meta name="robots" content="noindex, nofollow" />
+	<title>Signature mail · Clown, dos, tres</title>
+	<link rel="icon" href="/favicon.ico" />
+	<style>
+		body {
+			margin: 0;
+			background: #fbf6ea;
+			color: #241512;
+			font-family: Georgia, 'Times New Roman', serif;
+			line-height: 1.6;
+		}
+		main {
+			max-width: 640px;
+			margin: 0 auto;
+			padding: 2rem 1rem 3rem;
+		}
+		h1 {
+			color: #7a1f1f;
+			font-size: 1.6rem;
+			margin: 0 0 0.5rem;
+		}
+		h2 {
+			color: #7a1f1f;
+			font-size: 1.15rem;
+			margin: 2rem 0 0.5rem;
+		}
+		.cadre {
+			background: #fff;
+			border: 1px solid #e3d6bd;
+			border-radius: 6px;
+			padding: 1.25rem;
+			margin: 1rem 0;
+			overflow-x: auto;
+		}
+		button {
+			font: inherit;
+			font-weight: bold;
+			background: #7a1f1f;
+			color: #fbf6ea;
+			border: 0;
+			border-radius: 4px;
+			padding: 0.6rem 1.2rem;
+			cursor: pointer;
+		}
+		button:hover {
+			background: #a92727;
+		}
+		.ok {
+			color: #2e6b2e;
+			margin-left: 0.75rem;
+		}
+		ol {
+			padding-left: 1.3rem;
+		}
+		li {
+			margin-bottom: 0.4rem;
+		}
+		pre {
+			white-space: pre-wrap;
+			font-family: inherit;
+			margin: 0;
+		}
+	</style>
+</head>
+<body>
+	<main>
+		<h1>Signature mail Clown, dos, tres</h1>
+		<p>Pour répondre aux courriers du collectif depuis Gmail.</p>
+
+		<div class="cadre">
+			<div id="signature"><table cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; font-family: Georgia, 'Times New Roman', serif; font-size: 13px; line-height: 1.5; color: #241512;"><tr><td style="padding: 0 0 8px 0;"><a href="https://clowndostres.com/" style="text-decoration: none;"><img src="https://clowndostres.com/signature/clown-dos-tres.png" width="240" height="64" alt="Clown, dos, tres · Les Mercredis du Clown" style="display: block; border: 0; width: 240px; height: 64px;" /></a></td></tr><tr><td style="padding: 0;"><strong style="color: #7a1f1f;">Péniche Grande Fantaisie</strong><br />3 quai de l’Oise, 75019 Paris<br /><a href="mailto:contact@clowndostres.com" style="color: #7a1f1f;">contact@clowndostres.com</a> · <a href="https://clowndostres.com/" style="color: #7a1f1f;">clowndostres.com</a></td></tr></table></div>
+		</div>
+
+		<button type="button" id="copier">Copier la signature</button><span class="ok" id="copie" hidden>Copiée.</span>
+
+		<h2>L’installer dans Gmail (ordinateur)</h2>
+		<ol>
+			<li>Cliquez sur «&nbsp;Copier la signature&nbsp;» ci-dessus.</li>
+			<li>Dans Gmail, cliquez sur la roue dentée en haut à droite, puis sur «&nbsp;Voir tous les paramètres&nbsp;».</li>
+			<li>Onglet «&nbsp;Général&nbsp;», rubrique «&nbsp;Signature&nbsp;»&nbsp;: cliquez sur «&nbsp;Créer&nbsp;», nommez-la «&nbsp;Clown, dos, tres&nbsp;».</li>
+			<li>Collez la signature dans le cadre (Cmd + V sur Mac, Ctrl + V sur PC).</li>
+			<li>Juste en dessous, dans «&nbsp;Paramètres par défaut des signatures&nbsp;», choisissez «&nbsp;Clown, dos, tres&nbsp;» pour «&nbsp;Nouveaux e-mails&nbsp;» et pour «&nbsp;Réponse/transfert&nbsp;».</li>
+			<li>Tout en bas de la page&nbsp;: «&nbsp;Enregistrer les modifications&nbsp;».</li>
+		</ol>
+		<p>Ajoutez votre prénom au-dessus de la signature en écrivant chaque mail.</p>
+
+		<h2>Sur téléphone (appli Gmail)</h2>
+		<p>L’appli n’accepte que du texte. Menu ☰, «&nbsp;Paramètres&nbsp;», votre compte, «&nbsp;Signature mobile&nbsp;», puis collez&nbsp;:</p>
+		<div class="cadre">
+			<pre id="texte">Clown, dos, tres · Les Mercredis du Clown
+Péniche Grande Fantaisie, 3 quai de l’Oise, 75019 Paris
+contact@clowndostres.com · clowndostres.com</pre>
+		</div>
+	</main>
+
+	<script>
+		const bouton = document.getElementById('copier');
+		const signature = document.getElementById('signature');
+		const texte = document.getElementById('texte').textContent;
+		const copie = document.getElementById('copie');
+
+		// Copie de secours : sélectionner la signature affichée, comme à la souris.
+		function copierParSelection() {
+			const plage = document.createRange();
+			plage.selectNodeContents(signature);
+			const selection = window.getSelection();
+			selection.removeAllRanges();
+			selection.addRange(plage);
+			const reussi = document.execCommand('copy');
+			selection.removeAllRanges();
+			return reussi;
+		}
+
+		bouton.addEventListener('click', async () => {
+			let reussi = false;
+			try {
+				await navigator.clipboard.write([
+					new ClipboardItem({
+						'text/html': new Blob([signature.innerHTML], { type: 'text/html' }),
+						'text/plain': new Blob([texte], { type: 'text/plain' }),
+					}),
+				]);
+				reussi = true;
+			} catch {
+				reussi = copierParSelection();
+			}
+			copie.textContent = reussi ? 'Copiée.' : 'Sélectionnez la signature à la souris, puis Cmd + C.';
+			copie.hidden = false;
+		});
+	</script>
+</body>
+</html>
