@@ -34,7 +34,7 @@ const photos = await Promise.all(
 		};
 	}),
 );
-const credit = `Photographie : ${galerie.photographe}.`;
+const credit = `Photographie\u00a0: ${galerie.photographe}.`;
 ---
 
 <Layout
@@ -61,7 +61,17 @@ const credit = `Photographie : ${galerie.photographe}.`;
 					)
 				}
 			</p>
-			<p class="credit">{credit}</p>
+			<p class="credit">
+				{
+					galerie.lienPhotographe ? (
+						<>
+							Photographie&nbsp;: <a href={galerie.lienPhotographe}>{galerie.photographe}</a>.
+						</>
+					) : (
+						credit
+					)
+				}
+			</p>
 			<p class="soutien">Un événement organisé avec le soutien de l’association {site.sceneOuverte.soutien}.</p>
 
 			<ol class="mosaique">

@@ -7,6 +7,7 @@ export type GalerieEvenement = {
 	onglet: string; // libellé court de l'onglet
 	jour: string; // AAAA-MM-JJ
 	photographe: string;
+	lienPhotographe?: string; // site du photographe : son nom devient un lien dans le crédit
 	lieu: string;
 	telechargement: boolean; // les artistes peuvent télécharger les photos
 };
