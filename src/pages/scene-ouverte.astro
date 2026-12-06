@@ -3,7 +3,11 @@ import { Image } from 'astro:assets';
 import Layout from '../layouts/Layout.astro';
 import { site } from '../data/site';
 import { galeries } from '../data/galeries';
+import { evenements } from '../data/evenements';
 import poster from '../assets/agenda/scene-ouverte-25-nov-2026.jpg';
+
+// Édition dont l'affiche est montrée : son crédit photo accompagne l'affiche.
+const edition = evenements.find((e) => e.image === poster);
 
 const criteres = [
 	'Vos nom / prénom / nom de scène',
@@ -59,7 +63,17 @@ const criteres = [
 				<Image src={poster} alt="Affiche Scène Ouverte Clown, 2de édition, mercredi 25 novembre 2026 à 20h, Péniche Grande Fantaisie" />
 				<p class="mentions">
 					Un événement organisé avec le soutien de l’association <strong>{site.sceneOuverte.soutien}</strong>.<br />
-					Photo et vidéo : <strong>{site.sceneOuverte.photoVideo}</strong>
+					{
+						edition?.photographe ? (
+							<>
+								Photographie&nbsp;: <strong>{edition.photographe}</strong>
+							</>
+						) : (
+							<>
+								Photo et vidéo&nbsp;: <strong>{site.sceneOuverte.photoVideo}</strong>
+							</>
+						)
+					}
 				</p>
 			</div>
 		</div>

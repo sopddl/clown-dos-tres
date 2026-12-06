@@ -32,6 +32,7 @@ export type Evenement = {
 	photoAlt?: string;
 	reservation?: boolean; // affiche un bouton « Réserver » (mail à contact@)
 	reporte?: string; // date reportée/annulée : texte affiché à la place de l'heure, ex. « Reporté en décembre »
+	photographe?: string; // scène ouverte : photographe de la soirée, remplace « Photo et vidéo : » site.sceneOuverte.photoVideo
 };
 
 export const evenements: Evenement[] = [
@@ -161,5 +162,6 @@ export const evenements: Evenement[] = [
 		type: 'scene-ouverte',
 		image: sceneOuverteNovembre,
 		reservation: true,
+		photographe: 'Marc Le Clanche', // et non Alain Ramirez (Pancho, 6 décembre)
 	},
 ];
