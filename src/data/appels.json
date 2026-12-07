@@ -7,11 +7,11 @@
   "region": "Auvergne-Rhône-Alpes",
   "pays": "France",
   "lieu": "Parc des Arts, sous chapiteau",
-  "date_limite": null,
-  "dates_evenement": "2026 : 20-23 mai ; 2027 : mai (dates non publiées)",
+  "date_limite": "2027-01-31",
+  "dates_evenement": "12-15 mai 2027",
   "recurrence": "annuel (mai)",
-  "edition": "2027 (13e ; 2026 = 12e)",
-  "statut": "récurrent/à venir",
+  "edition": "13e (2027)",
+  "statut": "ouvert",
   "duree_numero": "numéros courts de quelques minutes (durée max non confirmée sur une source ouverte)",
   "criteres": "Numéros de clown courts joués autour d'une piste ; toutes formes de clown (avec ou sans nez, solo ou groupe, traditionnel ou expérimental)",
   "remuneration": null,
@@ -23,7 +23,7 @@
    "https://www.placegrenet.fr/2024/05/13/le-festival-du-numero-de-clown-de-retour-au-parc-bachelard-de-grenoble-pour-une-dixieme-edition/629194"
   ],
   "fiabilite": "haute",
-  "notes": "Toujours fermé au 2026-11-30 : le site confirme que les candidatures pour l'édition 2027 ouvriront en décembre 2026 (pas encore ouvertes à cette date). C'est le festival le plus proche de la demande (numéros de clown). La date limite n'est pas encore publiée."
+  "notes": "Appel 2027 désormais ouvert (confirmé le 2026-12-07) : « Dépose ta candidature avant le 31 janvier 2027 » pour la 13e édition (12-15 mai 2027). La page ne détaille pas davantage les modalités (durée exacte, formulaire précis) : se référer au contact du festival."
  },
  {
   "nom": "Viva Cité – sélection OFF",
@@ -37,7 +37,7 @@
   "dates_evenement": "14-16 mai 2027",
   "recurrence": "annuel",
   "edition": "38e (2027)",
-  "statut": "ouvert",
+  "statut": "récurrent/à venir",
   "duree_numero": null,
   "criteres": "Compagnies professionnelles des arts de la rue. Disciplines citées : théâtre, danse, cirque, clown, marionnette, musique. Un formulaire par spectacle, avec dossier, photos, vidéo et calendrier de tournée. Environ 40 compagnies accueillies.",
   "remuneration": null,
@@ -50,7 +50,7 @@
    "https://sotteville-les-rouen.fr/sortir/culture/viva-cite/"
   ],
   "fiabilite": "haute",
-  "notes": "Inscriptions OFF du lundi 19 octobre au mercredi 2 décembre 2026. Les conditions d'accueil (défraiement, hébergement) ne sont pas précisées sur les pages consultées."
+  "notes": "Inscriptions OFF 2027 closes le 2 décembre 2026 (vérifié le 2026-12-07 : la page confirme toujours cette échéance, désormais passée, et ne donne aucune date pour une édition 2028). Candidature pour l'édition 2027 (14-16 mai) désormais close ; appel suivant probablement à l'automne 2027 pour 2028."
  },
  {
   "nom": "Et 20 l'Été – Festival des arts de la rue du 20e",
@@ -87,24 +87,24 @@
   "region": "Bourgogne-Franche-Comté",
   "pays": "France",
   "lieu": "Rues, places, parcs de la ville",
-  "date_limite": null,
+  "date_limite": "2027-01-10",
   "dates_evenement": "22-25 juillet 2027",
   "recurrence": "annuel (juillet)",
-  "edition": "40e en 2027 (l'édition 2026 était la 39e)",
-  "statut": "récurrent/à venir",
+  "edition": "40e (2027)",
+  "statut": "ouvert",
   "duree_numero": null,
-  "criteres": "Candidature libre de compagnies, par formulaire en ligne. Environ 130 compagnies retenues par un comité, avec diversité de styles (émergentes ou confirmées, petites ou grandes formes). Un second appel concerne les « lieux de convivialité ».",
+  "criteres": "Candidature libre de compagnies, par formulaire en ligne. Environ 130 compagnies retenues par un comité, avec diversité de styles (émergentes ou confirmées, petites ou grandes formes). Spectacles créés entre 2022 et 2027. Un second appel concerne les « lieux de convivialité » (même date limite, mention « Candidature lieu de convivialité 2027 » dans l'objet du mail).",
   "remuneration": "Aucune : les compagnies du Off se produisent par leurs propres moyens. Hébergement possible chez l'habitant.",
   "frais_inscription": null,
   "contact": "52 quai Saint-Cosme, 71100 Chalon-sur-Saône ; coordination Off : Lucile Chesnais Slootman",
   "lien": "https://www.chalondanslarue.com/en/fr/nos-activites/le-festival/selection-off",
   "sources": [
    "https://www.chalondanslarue.com/en/fr/nos-activites/le-festival/selection-off",
-   "https://www.info-chalon.com/articles/2025/12/02/105689/appel-a-candidatures-pour-chalon-dans-la-rue-2026/",
+   "https://www.artcena.fr/fil-vie-pro/participez-au-off-de-chalon-dans-la-rue-2027",
    "https://www.jds.fr/chalon-sur-saone/manifestations/festival/festival-chalon-dans-la-rue-1489341_A"
   ],
   "fiabilite": "haute",
-  "notes": "Toujours fermé au 2026-11-30 : la page officielle confirme que l'appel « sera ouvert à partir du 1er décembre » (fenêtre similaire à 2026 : 1er décembre 2025 – 8 janvier 2026). Aucun appel 2027 encore publié ; prévoir une fenêtre autour du 1er décembre 2026 – début janvier 2027."
+  "notes": "Appel 2027 confirmé ouvert le 2026-12-07 : date limite le 10 janvier 2027 pour la Sélection Off et les Lieux de convivialité (source Artcena). Réponses du comité entre le 1er et le 15 mars 2027. La page officielle confirme une ouverture « à partir du 1er décembre » sans afficher elle-même la date limite exacte."
  },
  {
   "nom": "Festival international de théâtre de rue d'Aurillac – Compagnies de passage",
@@ -611,7 +611,7 @@
   "dates_evenement": "Inscriptions du 2 novembre au 6 décembre 2026 ; auditions le 24 janvier 2027, sous chapiteau de l'École du cirque de Bordeaux",
   "recurrence": "annuelle (inscriptions novembre-décembre)",
   "edition": "campagne 2026-2027",
-  "statut": "ouvert",
+  "statut": "récurrent/à venir",
   "duree_numero": null,
   "criteres": "15-26 ans, résidant en Gironde, cirque amateur ou en voie de professionnalisation ; solo, duo ou groupe",
   "remuneration": "Accompagnement : ateliers, masterclass, rencontres pros, passages sur scènes professionnelles",
@@ -623,7 +623,7 @@
    "https://bulletinbordelais.eu/tremplin-cirque-le-departement-met-a-lhonneur-de-jeunes-nouvelles-dates-appel-a-candidature-pour-la-7e-edition-de-talents-davance/"
   ],
   "fiabilite": "haute",
-  "notes": "Page gironde.fr de nouveau accessible au 2026-11-30 (elle renvoyait une erreur 403 précédemment) : campagne 2026-2027 confirmée (inscriptions du 2 novembre au 6 décembre 2026, auditions le 24 janvier 2027). Tremplin cirque réservé aux 15-26 ans résidant en Gironde : non accessible à une compagnie parisienne, conservé à titre informatif."
+  "notes": "Inscriptions closes depuis le 6 décembre 2026 (campagne 2026-2027, auditions le 24 janvier 2027) ; page gironde.fr de nouveau inaccessible (erreur 403) le 2026-12-07, non revérifiée directement. Tremplin cirque réservé aux 15-26 ans résidant en Gironde : non accessible à une compagnie parisienne, conservé à titre informatif. Prochain appel probable à l'automne 2027."
  },
  {
   "nom": "Scène ouverte – Festival du Clown « comme un petit coquelicot… »",
@@ -868,7 +868,7 @@
   "dates_evenement": "Répétitions et représentations de fin septembre 2027 à fin janvier 2028 (environ 10 semaines de répétitions et 7 semaines de représentations)",
   "recurrence": "Annuelle (création de Noël)",
   "edition": "2027–28",
-  "statut": "ouvert",
+  "statut": "récurrent/à venir",
   "duree_numero": null,
   "criteres": "Artistes de cirque et clowns de Finlande et de l'étranger. Intérêt particulier pour les numéros sur le thème plage ou vacances et pour les créateurs de réactions en chaîne mécaniques (« effet domino »). Musique live. Candidatures étudiées au fil de l'eau",
   "remuneration": "Non précisée (engagement sur une saison de création)",
@@ -880,7 +880,7 @@
    "https://www.fedec.eu/en/article/1009-winter-circus-2027-28-open-call-for-circus-artists-dance-theatre-hurjaruuth-helsinki-fin"
   ],
   "fiabilite": "haute",
-  "notes": "Ce n'est pas un festival : c'est un engagement de plusieurs mois dans un spectacle. Tous les candidats recevront une réponse avant le 31/01/2027. Au 2026-11-30, aucune clôture n'est confirmée : les sources précédentes (fedec.eu, circuscentrum.be) renvoient désormais une erreur 404 et le formulaire de candidature ne charge pas correctement. Candidature probablement toujours examinée au fil de l'eau, mais non reconfirmée directement ; contacter wintercircus@hurjaruuth.fi avant de candidater."
+  "notes": "Appel clos depuis le 15 novembre 2026 (confirmé le 2026-12-07) ; réponses aux candidats attendues fin janvier 2027. C'est un engagement de plusieurs mois dans un spectacle (production de Noël), pas un festival. Production annuelle : prochain appel probablement à l'automne 2027 pour l'édition 2028-29 ; contacter wintercircus@hurjaruuth.fi pour confirmer le calendrier."
  },
  {
   "nom": "LoL! Clown Open Stage",
@@ -1293,5 +1293,30 @@
   ],
   "fiabilite": "moyenne",
   "notes": "Seul festival trouvé avec une scène ouverte NOMMÉE « clowns ». Aucune procédure de candidature formalisée en ligne : contacter l'association pour connaître les modalités (et confirmer que l'édition 2027 aura bien lieu — non confirmé au 2026-11-30)."
+ },
+ {
+  "nom": "Les Échappées – festival d'arts de la rue",
+  "type": "festival rue/cirque",
+  "organisateur": "Association Saturnales, avec la Ville d'Argelès-sur-Mer",
+  "ville": "Argelès-sur-Mer",
+  "region": "Occitanie",
+  "pays": "France",
+  "lieu": "Espace public du village",
+  "date_limite": "2027-01-05",
+  "dates_evenement": "7 jeudis entre le 15 juillet et le 26 août 2027",
+  "recurrence": "annuel (jeudis d'été)",
+  "edition": "4e (2027)",
+  "statut": "ouvert",
+  "duree_numero": null,
+  "criteres": "Festival généraliste d'arts de rue en plein air (ex-« Samedis au Village », renommé « Échappées du Jeudi ») : vise à faire découvrir de nouvelles disciplines artistiques aux habitants et visiteurs. Le clown n'est pas nommé explicitement mais n'est pas exclu.",
+  "remuneration": null,
+  "frais_inscription": null,
+  "contact": "festival@saturnales.fr (questions) ; candidature par e-mail avec l'objet « Candidature - Les échappées 2027 - [Nom de la compagnie ; discipline artistique] »",
+  "lien": "https://www.artcena.fr/sites/default/files/2026-11/Appel%20%C3%A0%20Candidatures%20-%20Festival%20des%20arts%20de%20la%20rue%202027_0.pdf",
+  "sources": [
+   "https://www.artcena.fr/sites/default/files/2026-11/Appel%20%C3%A0%20Candidatures%20-%20Festival%20des%20arts%20de%20la%20rue%202027_0.pdf"
+  ],
+  "fiabilite": "moyenne",
+  "notes": "Nouvel ajout (2026-12-07). Le PDF de l'appel n'a pu être que partiellement lu (texte compressé) ; les éléments (dates, date limite, adresse de candidature) viennent de l'aperçu indexé par le moteur de recherche. Deux adresses apparaissent selon les sources (candidature@saturnales.fr et festival@saturnales.fr) : à vérifier avant l'envoi. Festival non spécifique au clown."
  }
 ]
