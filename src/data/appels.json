@@ -23,7 +23,7 @@
    "https://www.placegrenet.fr/2024/05/13/le-festival-du-numero-de-clown-de-retour-au-parc-bachelard-de-grenoble-pour-une-dixieme-edition/629194"
   ],
   "fiabilite": "haute",
-  "notes": "Appel 2027 désormais ouvert (confirmé le 2026-12-07) : « Dépose ta candidature avant le 31 janvier 2027 » pour la 13e édition (12-15 mai 2027). La page ne détaille pas davantage les modalités (durée exacte, formulaire précis) : se référer au contact du festival."
+  "notes": "Appel 2027 toujours ouvert (reconfirmé le 2026-12-14) : « Dépose ta candidature avant le 31 janvier 2027 » pour la 13e édition (12-15 mai 2027). La page ne détaille pas davantage les modalités (durée exacte, formulaire précis) : se référer au contact du festival."
  },
  {
   "nom": "Viva Cité – sélection OFF",
@@ -114,7 +114,7 @@
   "region": "Auvergne-Rhône-Alpes",
   "pays": "France",
   "lieu": "Espaces publics de la ville",
-  "date_limite": null,
+  "date_limite": "2027-02-26",
   "dates_evenement": "2026 : 19-22 août ; 2027 : août (dates non publiées)",
   "recurrence": "annuel (août)",
   "edition": "2027",
@@ -130,7 +130,7 @@
    "https://www.aurillac.net/faq/faq-compagnie/"
   ],
   "fiabilite": "haute",
-  "notes": "Calendrier 2026 : compagnies individuelles à partir du 23 février, finalisation au plus tard le 23 mars. Inscriptions suspendues dès que la jauge (environ 600) est atteinte ; en 2026 elles ont été limitées au bout de deux jours : s'inscrire dès l'ouverture."
+  "notes": "Confirmé le 2026-12-14 : pour 2027, les inscriptions des compagnies individuelles ouvrent le 1er février à 9h, finalisation des dossiers au plus tard le 26 février 2027. Inscriptions suspendues dès que la jauge (environ 600) est atteinte ; en 2026 elles ont été limitées au bout de deux jours : s'inscrire dès l'ouverture (le 1er février, pas encore atteinte à la date de cette vérification)."
  },
  {
   "nom": "Les Zaccros d'ma rue – dispositif « Coups de Projecteur »",
@@ -1253,9 +1253,9 @@
   "lieu": "Espace public, les 9 arrondissements de Lyon",
   "date_limite": "2026-12-08",
   "dates_evenement": "29 juin – 29 août 2027",
-  "recurrence": "annuel",
+  "recurrence": "annuel (chaque été)",
   "edition": null,
-  "statut": "ouvert",
+  "statut": "récurrent/à venir",
   "duree_numero": null,
   "criteres": "Associations et équipes artistiques proposant une programmation gratuite, en plein air, accessible à tous, dans l'espace public lyonnais. Disciplines citées sur la page officielle : musique, cinéma, cirque, théâtre, danse, transdisciplinarité — aucune discipline n'est explicitement exclue. Le clown n'est pas nommé mais rien ne l'exclut (cirque/transdisciplinarité).",
   "remuneration": null,
@@ -1266,7 +1266,7 @@
    "https://www.lyon.fr/node/34853"
   ],
   "fiabilite": "moyenne",
-  "notes": "Festival généraliste d'arts de l'espace public (pas spécifique clown). Dossier via le Portail des aides de la Ville de Lyon pour une demande de subvention, sinon envoi direct par mail. Vérifier auprès de l'organisateur que les numéros de clown/cirque sont bien éligibles avant de candidater."
+  "notes": "Candidatures pour l'édition 2027 (29 juin-29 août) closes depuis le 8 décembre 2026 (reconfirmé le 2026-12-14) ; passé en récurrent/à venir. La page ne mentionne ni édition 2028 ni nouvelle fenêtre de candidature, mais l'événement revient chaque été : prochain appel probablement à l'automne/hiver 2027. Festival généraliste d'arts de l'espace public (pas spécifique clown) : vérifier auprès de l'organisateur que les numéros de clown/cirque sont bien éligibles avant de candidater."
  },
  {
   "nom": "Est-ce que tu Breizh — scène ouverte « Clowns »",
