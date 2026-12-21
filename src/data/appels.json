@@ -1126,7 +1126,7 @@
   "dates_evenement": "14-16 mai 2027",
   "recurrence": "annuel",
   "edition": null,
-  "statut": "ouvert",
+  "statut": "récurrent/à venir",
   "duree_numero": "jusqu'à 25 min le vendredi, jusqu'à 40 min samedi et dimanche",
   "criteres": "Artistes de rue (individus, collectifs ou compagnies). Programme principal : 7-8 spectacles « au chapeau » joués chacun 5 fois, plus un cabaret final caritatif de clôture. Matériel stockable sur place (containers non surveillés la journée, fermés la nuit).",
   "remuneration": "Pas de cachet fixe (recettes du chapeau) ; remboursement voyage 500 € par artiste ; indemnité repas 150 CHF (30 CHF x 5) ; hébergement en hôtel pris en charge ; compensation en cas d'annulation météo.",
@@ -1138,7 +1138,7 @@
    "https://form.jotform.com/242621680189359"
   ],
   "fiabilite": "haute",
-  "notes": "Festival de rue généraliste (pas spécifiquement clown), mais ouvert à toutes formes de numéros « au chapeau ». Candidature uniquement par formulaire en ligne."
+  "notes": "Candidature 2027 close depuis le 15 décembre 2026 (reconfirmé le 2026-12-21 : le formulaire JotForm, toujours en ligne, détaille bien l'édition du 14-16 mai 2027 malgré un titre de page resté sur « 22/24 maggio 2026 »). Festival de rue généraliste (pas spécifiquement clown), ouvert à toutes formes de numéros « au chapeau ». Prochain appel probablement à l'automne/hiver 2027 pour l'édition 2028."
  },
  {
   "nom": "Ferrara Buskers Festival",
@@ -1317,6 +1317,6 @@
    "https://www.artcena.fr/sites/default/files/2026-11/Appel%20%C3%A0%20Candidatures%20-%20Festival%20des%20arts%20de%20la%20rue%202027_0.pdf"
   ],
   "fiabilite": "moyenne",
-  "notes": "Nouvel ajout (2026-12-07). Le PDF de l'appel n'a pu être que partiellement lu (texte compressé) ; les éléments (dates, date limite, adresse de candidature) viennent de l'aperçu indexé par le moteur de recherche. Deux adresses apparaissent selon les sources (candidature@saturnales.fr et festival@saturnales.fr) : à vérifier avant l'envoi. Festival non spécifique au clown."
+  "notes": "Le PDF de l'appel n'a pu être que partiellement lu (texte compressé). Reconfirmé le 2026-12-21 : seule l'adresse candidature@saturnales.fr apparaît en lien mailto dans le document (festival@saturnales.fr, mentionnée par une autre source, n'y figure pas) ; utiliser candidature@saturnales.fr. Dates et date limite inchangées depuis le 2026-12-07. Festival non spécifique au clown."
  }
 ]
