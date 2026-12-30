@@ -34,6 +34,24 @@ export type Actualite = {
 
 export const actualites: Actualite[] = [
 	{
+		id: 'atelier-trimestriel-clown-2027',
+		jour: '2026-12-30',
+		date: 'Atelier trimestriel · tous les mardis du 2 février au 27 avril 2027',
+		titre: 'Atelier trimestriel de clown avec François Durègne à la Péniche Grande Fantaisie',
+		source: 'Péniche Grande Fantaisie',
+		accroche:
+			'Une aventure personnelle et collective à la recherche de son clown, quatorze mardis durant, jusqu’à la présentation d’un numéro devant le public.',
+		texte: [
+			'Le clown fait rire. C’est sa nature, sa fonction, sa raison d’être — et c’est pourquoi le public, qui a toujours besoin de rire, l’adore. Provocateur, détonateur d’émotion, il se lance à corps perdu et sans filet sur scène pour partager un moment de joie avec le spectateur et toucher, magie ultime, notre âme d’enfant.',
+			'Cet atelier hebdomadaire trimestriel est une invitation à une aventure à la fois personnelle et collective. Il s’adresse à toute personne, avec ou sans expérience, désireuse de s’engager dans un travail de création et de recherche du clown. Seul prérequis demandé, mais non négociable : l’engagement sur toute la période, et une bienveillance sans laquelle ce travail est tout simplement impossible.',
+			'Le clown se trouve dans le plaisir d’être en scène ; sa naissance passe par le lâcher prise — confiance et générosité en sont les mots clés. Une attention particulière est portée à « l’écriture » du numéro : pour le clown, tout est toujours prétexte à faire son numéro, à tel point qu’on est en droit de se demander si c’est le numéro qui fait le clown, ou le clown qui fait le numéro. Autre spécificité : le clown est son propre dramaturge.',
+			'Afin que chacune et chacun reparte avec des outils de travail concrets, l’objectif est de présenter un numéro devant le public en fin de parcours, lors d’une présentation le mercredi 28 avril 2027 à 20h. Car une fois sur scène, une seule chose compte : le jeu, le jeu et rien que le jeu — et la complicité créée avec le public.',
+			'La pédagogie proposée repose sur quelques principes : le clown est un personnage fantastique né de l’univers personnel de chacun ; sa technique, spécifique, vient du masque — le clown contemporain hérite de l’arlequin et de la commedia dell’arte. Quand on donne âme et corps au clown, la technique suit intuitivement. Sa recherche est un travail pragmatique, au service d’un numéro ou d’une scène très concrète, sans rien d’analytique ni d’abstrait. Il n’y a pas de « méthode » de création du clown, mais un processus créatif qui met en jeu une dynamique entre l’acteur et un regard extérieur.',
+			'Tous les mardis de 19h à 22h30, du 2 février au 27 avril 2027 (14 ateliers, présentation incluse), à la Péniche Grande Fantaisie, 3 quai de l’Oise, 75019 Paris. Pas d’atelier le mardi 16 février (date à reprogrammer). Cotisation : 360 € (120 €/mois). Groupe limité à 10 personnes.',
+			'Renseignements et inscriptions : contact@clowndostres.com.',
+		].join('\n\n'),
+	},
+	{
 		id: 'stage-clown-toujours',
 		jour: '2026-10-22',
 		date: 'Stage · week-ends des 14-15 et 21-22 novembre 2026',

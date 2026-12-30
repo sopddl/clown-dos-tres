@@ -37,6 +37,22 @@ export type Evenement = {
 
 export const evenements: Evenement[] = [
 	{
+		date: 'Tous les mardis du 2 février au 27 avril 2027',
+		jour: '2027-02-02',
+		jourFin: '2027-04-27',
+		debut: '19:00',
+		fin: '22:30',
+		heure: 'De 19h à 22h30',
+		titre: 'Atelier trimestriel de clown avec François Durègne',
+		description:
+			'Un atelier hebdomadaire ouvert à toutes et tous, avec ou sans expérience, pour partir à la recherche de son clown et construire un numéro : 14 séances, présentation publique en fin de parcours le mercredi 28 avril 2027 à 20h. Seul prérequis, non négociable : l’engagement sur toute la période. Pas d’atelier le mardi 16 février (date à reprogrammer). Groupe limité à 10 personnes.',
+		lieu: 'Péniche Grande Fantaisie, 3 quai de l’Oise, 75019 Paris',
+		prix: '360 € (120 €/mois)',
+		type: 'atelier',
+		reservation: true,
+		lien: '/actualites/#atelier-trimestriel-clown-2027',
+	},
+	{
 		date: 'Mercredi 30 septembre 2026',
 		jour: '2026-09-30',
 		debut: '19:00',
