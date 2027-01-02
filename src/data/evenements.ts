@@ -94,6 +94,22 @@ export const evenements: Evenement[] = [
 		reservation: true,
 	},
 	{
+		// Reprise du cabaret du 16 décembre 2026 ; même affiche et même présentation, seule la date change.
+		date: 'Mercredi 10 mars 2027',
+		jour: '2027-03-10',
+		debut: '20:30',
+		heure: '20h30',
+		titre: 'Clownologie',
+		description:
+			'Imaginez une science qui révolutionne définitivement notre façon de percevoir les relations interhumaines et notre rapport au monde. Une certitude : le 21ᵉ siècle sera clownesque ou ne sera pas.\n\nCabaret clown par le collectif Clown, dos, tres.',
+		lieu: 'Péniche Grande Fantaisie, 3 quai de l’Oise, 75019 Paris',
+		prix: '12 €',
+		image: clownologieDecembre,
+		imageAlt: 'Affiche Clownologie, cabaret clown du collectif Clown, dos, tres, mercredi 10 mars 2027 à 20h30, Péniche Grande Fantaisie, entrée 12 euros',
+		type: 'clownologie',
+		reservation: true,
+	},
+	{
 		date: 'Mercredi 2 décembre 2026',
 		jour: '2026-12-02',
 		debut: '20:30',
